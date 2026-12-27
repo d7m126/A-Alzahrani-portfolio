@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/* Colours that change with the theme */
+:root {
+  --canvas: #ffffff;
+  --ink: #111827;
+}
+
+[data-theme='dark'] {
+  --canvas: #000000;
+  --ink: #ffffff;
+}
+
+/* Exposed as utilities: bg-canvas, text-ink, border-ink, shadow-hard, tablet:* */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-ink: var(--ink);
+  --shadow-hard: -3px 4px 0 var(--ink);
+  --font-sans: 'Google Sans', 'Noto Sans Arabic', Arial, sans-serif;
+  --breakpoint-tablet: 50.0625rem; /* 801px */
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth bg-canvas text-ink;
+  }
+
+  body {
+    @apply font-extrabold leading-[normal];
+  }
+
+  p {
+    @apply font-normal;
+  }
+
+  * {
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+}
+
+/* The bordered box with a hard shadow, used by the nav, cards and button */
+@utility panel {
+  @apply rounded-[10px] border-2 border-ink bg-canvas shadow-hard;
+}

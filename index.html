@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alzahrani Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Noto+Sans+Arabic:wght@400;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script>
+      // Runs before first paint so a saved dark theme doesn't flash white
+      document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'
+    </script>
+  </head>
+
+  <body class="mx-auto max-w-[1200px]">
+    <!-- Font Awesome Free v7.3.1 icon, reused by every card - https://fontawesome.com/license/free -->
+    <svg class="hidden" aria-hidden="true">
+      <symbol id="icon-arrow" viewBox="0 0 512 512">
+        <path fill="currentColor" d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0-201.4 201.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3 448 192c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 96C35.8 96 0 131.8 0 176L0 432c0 44.2 35.8 80 80 80l256 0c44.2 0 80-35.8 80-80l0-80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 80c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l80 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 96z" />
+      </symbol>
+    </svg>
+
+    <div class="overflow-x-clip px-5 py-[5px]">
+      <nav class="sticky top-0 z-10 w-full">
+        <div class="panel flex flex-col items-center justify-center gap-0.5 p-2.5 tablet:flex-row tablet:items-stretch tablet:justify-between tablet:gap-0 tablet:px-5 tablet:py-[15px]">
+          <button id="menu-toggle" type="button" class="cursor-pointer px-5 py-2.5 tablet:hidden" aria-label="Menu" aria-expanded="false">
+            <svg class="w-10" viewBox="0 0 640 640" aria-hidden="true"><path fill="currentColor" d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" /></svg>
+          </button>
+
+          <ul class="nav-group hidden flex-col items-center gap-0.5 data-open:flex tablet:flex tablet:flex-row tablet:items-stretch tablet:gap-[15px]">
+            <li class="px-5 py-2.5">
+              <button id="theme-toggle" type="button" class="menu-link cursor-pointer" data-lang="switchTheme">Switch Theme</button>
+            </li>
+          </ul>
+
+          <ul class="nav-group hidden flex-col items-center gap-0.5 data-open:flex tablet:flex tablet:flex-row tablet:items-stretch tablet:gap-[15px]">
+            <li class="rounded-[5px] px-5 py-2.5 has-aria-[current=true]:bg-ink has-aria-[current=true]:text-canvas">
+              <a href="#home" class="menu-link" data-lang="home">Home</a>
+            </li>
+            <li class="rounded-[5px] px-5 py-2.5 has-aria-[current=true]:bg-ink has-aria-[current=true]:text-canvas">
+              <a href="#experience" class="menu-link" data-lang="experience">Experience</a>
+            </li>
+            <li class="rounded-[5px] px-5 py-2.5 has-aria-[current=true]:bg-ink has-aria-[current=true]:text-canvas">
+              <a href="#projects" class="menu-link" data-lang="projects">Projects</a>
+            </li>
+          </ul>
+
+          <ul class="nav-group hidden flex-col items-center gap-0.5 data-open:flex tablet:flex tablet:flex-row tablet:items-stretch tablet:gap-[15px]">
+            <li class="px-5 py-2.5">
+              <button type="button" class="menu-link cursor-pointer" data-language="ar" lang="ar" aria-label="Switch to Arabic">العربية</button>
+            </li>
+            <li class="px-5 py-2.5">
+              <button type="button" class="menu-link cursor-pointer" data-language="en" aria-label="Switch to English">EN</button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <main class="flex flex-col gap-8 tablet:flex-row">
+        <aside class="mx-auto mt-[50px] h-dvh tablet:sticky tablet:top-[20dvh] tablet:mt-0 tablet:h-fit">
+          <div class="panel flex max-w-[400px] flex-col gap-5 px-[35px] py-5">
+            <div class="panel min-w-0 px-[35px] py-5">
+              <img class="w-full bg-white" src="/src/assets/contact-card-img.png" alt="" />
+            </div>
+            <div class="flex flex-col gap-5">
+              <div>
+                <h4 class="pb-[0.3rem] text-[1.2em] tablet:text-[1.3rem]" data-lang="cardTitle">Computer Science Graduate</h4>
+                <p class="pb-[0.3rem]" data-lang="cardAbout">IT guy who wants to be something important in the future</p>
+              </div>
+              <div>
+                <h5 class="pb-[0.3rem] text-[1.2em]" data-lang="currently">Currently:</h5>
+                <p class="pb-[0.3rem] font-extrabold">
+                  <span data-lang="traineeRole">Web Developer Trainee at</span>
+                  <b class="font-extrabold text-[blueviolet]">XEON</b>
+                </p>
+              </div>
+            </div>
+            <button type="button" class="panel w-full cursor-pointer p-2 text-center select-none hover:bg-ink hover:text-canvas" data-lang="contact">Contact</button>
+          </div>
+        </aside>
+
+        <div class="w-full max-w-[800px] min-w-0">
+          <section id="home" class="content flex min-h-screen items-center justify-center">
+            <div class="flex w-full flex-col items-center justify-between gap-5">
+              <h1 class="text-[3.5rem] tablet:text-[4rem]" data-lang="homeTitle">Abdulrahman Alzahrani</h1>
+              <div>
+                <p class="text-[1.8rem] tablet:text-[2rem]" data-lang="homeDescription">Computer Science graduate with a solid foundation in Web development. Seeking a position to apply programming and problem-solving skills while contributing to innovative projects. Eager to grow in the software development field and embrace new challenges to enhance expertise.</p>
+                <div class="w-fit" data-aos="fade-left">
+                  <a href="https://github.com/d7m126" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg class="w-[100px]" viewBox="0 0 640 640" aria-hidden="true"><path fill="currentColor" d="M480 96C515.3 96 544 124.7 544 160L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 160C96 124.7 124.7 96 160 96L480 96zM319.7 160C231.3 160 160 232.2 160 320.6C160 390 204.1 447.5 263.4 469C271.8 472.1 280 466.5 280 458.1L280 433.1C275.6 435 270 436.2 265 436.2C244.4 436.2 232.2 425 223.4 404C220 395.6 216.2 390.6 209 389.6C205.3 389.3 204 387.7 204 385.8C204 382.1 210.2 379.2 216.5 379.2C225.6 379.2 233.4 384.8 241.5 396.4C247.7 405.5 254.3 409.5 262.1 409.5C269.9 409.5 274.9 406.7 282.1 399.5C287.4 394.2 291.5 389.5 295.2 386.4C253.9 381.4 224.9 351.7 224.9 313.3C224.9 297.7 230.5 280.8 239.9 269.5C235.8 259.2 236.5 237.3 241.1 228.3C253.6 226.7 270.5 233.3 280.5 242.4C292.4 238.7 304.9 236.8 320.2 236.8C335.5 236.8 348 238.7 359.3 242.1C369 233.3 386.2 226.8 398.7 228.3C403.1 236.7 403.7 258.6 399.6 269.2C409.6 281.1 414.9 297 414.9 313.3C414.9 351.7 385.8 380.8 344 386.1C354.6 393 361.8 408 361.8 425.2L361.8 457.7C361.8 467.1 369.6 472.4 379 468.6C435.6 447 479.9 390.5 479.9 320.5C479.9 232.1 408 159.9 319.6 159.9z" /></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="experience" class="content flex min-h-screen items-center justify-center">
+            <div class="flex w-full flex-col items-center justify-between gap-5">
+              <h1 class="text-[3.5rem] tablet:text-[4rem]" data-lang="experienceTitle">Work Experience</h1>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex flex-col gap-[5px]">
+                    <h3 class="text-[1.5rem]" data-lang="analystTitle">Product Analyst</h3>
+                    <p class="text-[1.2em] tablet:text-[1em] italic" data-lang="analystDate">2025 Jun → Jul. Tarqeem, Riyadh</p>
+                    <p class="text-[1.2em] tablet:text-[1em]" data-lang="analystDesc">Leveraging data insights to drive product development and enhance user experience.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit" data-aos="fade-up">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex flex-col gap-[5px]">
+                    <h3 class="text-[1.5rem]" data-lang="supportTitle">IT Support</h3>
+                    <p class="text-[1.2em] tablet:text-[1em] italic" data-lang="supportDate">2025 Dec → Jan. Snood Hotels, Mecca</p>
+                    <p class="text-[1.2em] tablet:text-[1em]" data-lang="supportDesc">Providing technical support to end users and implementing IT solutions to improve workflow efficiency and business operations.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit" data-aos="fade-up">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex flex-col gap-[5px]">
+                    <h3 class="text-[1.5rem]" data-lang="developerTitle">Software Developer</h3>
+                    <p class="text-[1.2em] tablet:text-[1em] italic" data-lang="developerDate">2026 Oct → Mar. XEON, Dammam</p>
+                    <p class="text-[1.2em] tablet:text-[1em]" data-lang="developerDesc">Building innovative web applications that solve real-world problems, improve user experiences, and deliver meaningful value to businesses and communities.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+            </div>
+          </section>
+
+          <section id="projects" class="content flex min-h-screen items-center justify-center">
+            <div class="flex w-full flex-col items-center justify-between gap-5">
+              <h1 class="text-[3.5rem] tablet:text-[4rem]" data-lang="projectsTitle">Projects</h1>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex items-center gap-[10%] pb-2.5 pl-2">
+                    <div class="panel size-[100px]"></div>
+                    <div>
+                      <h3 class="text-[1.5rem]" data-lang="project1Title">Project Name</h3>
+                      <p class="text-[1.2em] tablet:text-[1em]" data-lang="project1Desc">Some key points</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit" data-aos="fade-right">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex items-center gap-[10%] pb-2.5 pl-2">
+                    <div class="panel size-[100px]"></div>
+                    <div>
+                      <h3 class="text-[1.5rem]" data-lang="project2Title">Project Name</h3>
+                      <p class="text-[1.2em] tablet:text-[1em]" data-lang="project2Desc">Some key points</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div class="max-w-[80%]">
+              <div class="w-fit" data-aos="fade-left">
+                <article class="panel flex flex-col px-2.5 py-[5px]">
+                  <svg class="w-[18px] self-end" viewBox="0 0 512 512" aria-hidden="true"><use href="#icon-arrow" /></svg>
+                  <div class="flex items-center gap-[10%] pb-2.5 pl-2">
+                    <div class="panel size-[100px]"></div>
+                    <div>
+                      <h3 class="text-[1.5rem]" data-lang="project3Title">Project Name</h3>
+                      <p class="text-[1.2em] tablet:text-[1em]" data-lang="project3Desc">Some key points</p>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
