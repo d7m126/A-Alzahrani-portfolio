@@ -1,7 +1,23 @@
 @import 'tailwindcss';
 
-/* Colours that change with the theme */
+/* Colours that change with the theme. Registering them as colours lets :root
+   fade them once for the whole page, instead of every element on its own. */
+@property --canvas {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ffffff;
+}
+
+@property --ink {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #111827;
+}
+
 :root {
+  transition:
+    --canvas 0.15s ease,
+    --ink 0.15s ease;
   --canvas: #ffffff;
   --ink: #111827;
 }
@@ -31,12 +47,6 @@
 
   p {
     @apply font-normal;
-  }
-
-  * {
-    transition:
-      background-color 0.2s ease,
-      color 0.2s ease;
   }
 }
 
