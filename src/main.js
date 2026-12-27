@@ -1,5 +1,6 @@
 import AOS from 'aos'
 import 'aos/dist/aos.css'
+import 'preline'
 import { translations } from './translations.js'
 
 const root = document.documentElement
@@ -53,9 +54,13 @@ window.addEventListener('scroll', trackScroll)
 window.addEventListener('resize', trackScroll)
 
 /* Theme (the saved theme is applied in index.html) */
-document.getElementById('theme-toggle').addEventListener('click', () => {
-  const next = root.dataset.theme === 'dark' ? 'light' : 'dark'
+const themeToggle = document.getElementById('theme-toggle')
+themeToggle.checked = root.dataset.theme === 'dark' // show the right icon on load
+
+themeToggle.addEventListener('change', () => {
+  const next = themeToggle.checked ? 'dark' : 'light'
   root.dataset.theme = next
+  root.classList.toggle('dark', next === 'dark')
   localStorage.setItem('theme', next)
 })
 

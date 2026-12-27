@@ -1,4 +1,13 @@
 @import 'tailwindcss';
+@plugin "daisyui";
+
+/* Preline: hs-* variants, its colours (bg-primary, bg-overlay...) and its classes */
+@import 'preline/variants.css';
+@import 'preline/theme.css';
+@source '../node_modules/preline/dist/*.js';
+
+/* dark: utilities follow the site's theme button, not the system setting */
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* Colours that change with the theme. Registering them as colours lets :root
    fade them once for the whole page, instead of every element on its own. */
