@@ -25,7 +25,7 @@ export const translations = {
     homeTitle: "Abdulrahman Alzahrani",
 
     homeDescription:
-      "Software developer with a Computer Science degree. I build web applications, automate everyday work, and turn user feedback and business needs into simple, useful solutions.",
+      "Software developer with experience in web development, workflow automation, product analytics and IT infrastructure. I turn user feedback and business needs into practical tools that make work easier. Computer Science graduate from Umm Al-Qura University, now building internal web applications at XEON.",
 
     experienceTitle: "Work Experience",
 
@@ -101,7 +101,7 @@ export const translations = {
     homeTitle: "عبدالرحمن الزهراني",
 
     homeDescription:
-      "مطور برمجيات حاصل على بكالوريوس في علوم الحاسب. أطور تطبيقات الويب، وأؤتمت الأعمال اليومية، وأحوّل آراء المستخدمين واحتياجات العمل إلى حلول بسيطة ومفيدة.",
+      "مطور برمجيات بخبرة في تطوير الويب وأتمتة سير العمل وتحليل المنتجات والبنية التحتية لتقنية المعلومات. أحوّل آراء المستخدمين واحتياجات العمل إلى أدوات عملية تسهّل العمل. خريج علوم الحاسب من جامعة أم القرى، وأعمل حالياً على تطوير تطبيقات ويب داخلية في XEON.",
 
     experienceTitle: "الخبرات العملية",
 
