@@ -60,6 +60,9 @@ export const translations = {
 
     projectsTitle: "Projects",
 
+    aiPartly: "Partly built with AI",
+    aiFully: "Fully built with AI",
+
     project1Title: "Camel Box",
     project1Desc:
       "A 24-level browser game that teaches flexbox: guide the camels to their carpets with Tailwind classes or plain CSS. Inspired by Flexbox Froggy.",
@@ -132,6 +135,9 @@ export const translations = {
       "تطوير تطبيقات ويب مبتكرة تحل مشكلات واقعية وتحسن تجربة المستخدم وتقدم قيمة حقيقية للأعمال والمجتمع.",
 
     projectsTitle: "المشاريع",
+
+    aiPartly: "بُني جزئياً بالذكاء الاصطناعي",
+    aiFully: "بُني بالكامل بالذكاء الاصطناعي",
 
     project1Title: "Camel Box",
     project1Desc:
