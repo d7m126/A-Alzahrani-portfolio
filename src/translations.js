@@ -71,8 +71,7 @@ export const translations = {
     project2Desc:
       "A mobile web app for sending grocery lists to your contacts and sharing them with your household, in English and Arabic. Built with Next.js, TypeScript and PostgreSQL. In progress.",
 
-    project3Title: "Project Name",
-    project3Desc: "Some key points"
+    project3Title: "Next"
   },
 
   ar: {
@@ -147,7 +146,6 @@ export const translations = {
     project2Desc:
       "تطبيق ويب للجوال لإرسال قوائم البقالة إلى جهات اتصالك ومشاركتها مع أفراد منزلك، بالعربية والإنجليزية. مبني باستخدام Next.js وTypeScript وPostgreSQL. قيد التطوير.",
 
-    project3Title: "اسم المشروع",
-    project3Desc: "أهم النقاط"
+    project3Title: "التالي"
   }
 };
