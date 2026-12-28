@@ -6,44 +6,67 @@ export const translations = {
     experience: "Experience",
     projects: "Projects",
 
-    cardTitle: "Computer Science Graduate",
+    cardTitle: "Software Developer",
     cardAbout:
-      "IT guy who wants to be something important in the future",
+      "I build web apps and automate everyday work.",
 
     currently: "Currently:",
-    traineeRole: "Web Developer Trainee at",
+    traineeRole: "Software Engineer Intern at",
 
     contact: "Contact",
+    contactTitle: "Contact Abdulrahman via email",
+    contactQuestion: "What do you want to say?",
+    contactPlaceholder: "Say hi...",
+    contactDirect: "Or email me directly:",
+    contactClose: "Close",
+    contactSend: "Send",
+    contactSubject: "Message from your portfolio",
 
     homeTitle: "Abdulrahman Alzahrani",
 
     homeDescription:
-      "Computer Science graduate with a solid foundation in Web development. Seeking a position to apply programming and problem-solving skills while contributing to innovative projects. Eager to grow in the software development field and embrace new challenges to enhance expertise.",
+      "Software developer with a Computer Science degree from Umm Al-Qura University. I build web applications with Node.js and Next.js, and I have automated email workflows for 30 employees and tracked 26 KPIs to support product decisions. I turn user feedback and business needs into technical solutions.",
 
     experienceTitle: "Work Experience",
 
     analystTitle: "Product Analyst",
-    analystDate: "2025 Jun → Jul. Tarqeem, Riyadh",
+    analystDate: "Jun 2025 → Sep 2025. Tarqeem, Riyadh",
+    analystStat1: "KPIs tracked",
+    analystPoint1: "Tracked KPIs to assess progress against targets.",
+    analystPoint2: "Launched a user feedback feature to inform development decisions.",
     analystDesc:
       "Leveraging data insights to drive product development and enhance user experience.",
 
     supportTitle: "IT Support",
-    supportDate: "2025 Dec → Jan. Snood Hotels, Mecca",
+    supportDate: "Oct 2025 → Jan 2026. Snood Hotels, Mecca",
+    supportStat1: "Hotels",
+    supportStat2: "Devices connected",
+    supportStat3: "Servers",
+    supportStat4: "Routers",
+    supportStat5: "Access points",
+    supportStat6: "CCTV cameras",
+    supportPoint1: "Deployed the network infrastructure and configured its equipment.",
+    supportPoint2: "Managed the booking systems and CCTV network, and resolved connectivity issues.",
     supportDesc:
       "Providing technical support to end users and implementing IT solutions to improve workflow efficiency and business operations.",
 
     developerTitle: "Software Developer",
-    developerDate: "2026 Oct → Mar. XEON, Dammam",
+    developerDate: "Oct 2026 → Present. XEON, Dammam",
+    developerStat1: "Employees with automated email workflows",
+    developerPoint1: "Built a custom portal on Power Platform to automate the email workflows.",
+    developerPoint2: "Build internal web applications with Node.js to support business operations.",
     developerDesc:
       "Building innovative web applications that solve real-world problems, improve user experiences, and deliver meaningful value to businesses and communities.",
 
     projectsTitle: "Projects",
 
-    project1Title: "Project Name",
-    project1Desc: "Some key points",
+    project1Title: "Camel Box",
+    project1Desc:
+      "A 24-level browser game that teaches flexbox: guide the camels to their carpets with Tailwind classes or plain CSS. Inspired by Flexbox Froggy.",
 
-    project2Title: "Project Name",
-    project2Desc: "Some key points",
+    project2Title: "Grocery",
+    project2Desc:
+      "A mobile web app for sending grocery lists to your contacts and sharing them with your household, in English and Arabic. Built with Next.js, TypeScript and PostgreSQL. In progress.",
 
     project3Title: "Project Name",
     project3Desc: "Some key points"
@@ -56,44 +79,67 @@ export const translations = {
     experience: "الخبرات",
     projects: "المشاريع",
 
-    cardTitle: "خريج علوم الحاسب",
+    cardTitle: "مطور برمجيات",
     cardAbout:
-      "متخصص تقنية معلومات يطمح إلى تحقيق إنجازات مؤثرة في المستقبل",
+      "أبني تطبيقات الويب وأؤتمت الأعمال اليومية.",
 
     currently: "حالياً:",
-    traineeRole: "متدرب تطوير ويب في",
+    traineeRole: "مهندس برمجيات متدرب في",
 
     contact: "تواصل",
+    contactTitle: "تواصل مع عبدالرحمن عبر البريد الإلكتروني",
+    contactQuestion: "ماذا تود أن تقول؟",
+    contactPlaceholder: "قل مرحباً...",
+    contactDirect: "أو راسلني مباشرة:",
+    contactClose: "إغلاق",
+    contactSend: "إرسال",
+    contactSubject: "رسالة من موقعك الشخصي",
 
     homeTitle: "عبدالرحمن الزهراني",
 
     homeDescription:
-      "خريج علوم حاسب يمتلك أساساً قوياً في تطوير الويب. أبحث عن فرصة لتطبيق مهارات البرمجة وحل المشكلات والمساهمة في المشاريع المبتكرة. أسعى إلى النمو في مجال تطوير البرمجيات ومواجهة تحديات جديدة لتطوير خبراتي المهنية.",
+      "مطور برمجيات حاصل على بكالوريوس علوم الحاسب من جامعة أم القرى. أطور تطبيقات الويب باستخدام Node.js وNext.js، وقمت بأتمتة مراسلات البريد الإلكتروني لـ 30 موظفاً ومتابعة 26 مؤشر أداء لدعم قرارات المنتج. أحوّل آراء المستخدمين واحتياجات العمل إلى حلول تقنية.",
 
     experienceTitle: "الخبرات العملية",
 
     analystTitle: "محلل منتجات",
-    analystDate: "يونيو 2025 → يوليو 2025، ترقيم - الرياض",
+    analystDate: "يونيو 2025 → سبتمبر 2025، ترقيم - الرياض",
+    analystStat1: "مؤشر أداء تمت متابعته",
+    analystPoint1: "متابعة مؤشرات الأداء لقياس التقدم نحو الأهداف.",
+    analystPoint2: "إطلاق ميزة لجمع آراء المستخدمين لدعم قرارات التطوير.",
     analystDesc:
       "استخدام تحليلات البيانات لدعم تطوير المنتجات وتحسين تجربة المستخدم.",
 
     supportTitle: "دعم تقنية المعلومات",
-    supportDate: "ديسمبر 2025 → يناير 2025، فنادق سنود - مكة",
+    supportDate: "أكتوبر 2025 → يناير 2026، فنادق سنود - مكة",
+    supportStat1: "فنادق",
+    supportStat2: "جهاز تم ربطه",
+    supportStat3: "خوادم",
+    supportStat4: "أجهزة توجيه",
+    supportStat5: "نقطة وصول",
+    supportStat6: "كاميرا مراقبة",
+    supportPoint1: "تنفيذ البنية التحتية للشبكة وتهيئة أجهزتها.",
+    supportPoint2: "إدارة أنظمة الحجز وشبكة كاميرات المراقبة وحل مشكلات الاتصال.",
     supportDesc:
       "تقديم الدعم التقني للمستخدمين وتنفيذ حلول تقنية لتحسين كفاءة العمل والعمليات التشغيلية.",
 
     developerTitle: "مطور برمجيات",
-    developerDate: "أكتوبر 2026 → مارس 2026، XEON - الدمام",
+    developerDate: "أكتوبر 2026 → الآن، XEON - الدمام",
+    developerStat1: "موظفاً تمت أتمتة بريدهم الإلكتروني",
+    developerPoint1: "بناء بوابة مخصصة على Power Platform لأتمتة مراسلات البريد.",
+    developerPoint2: "تطوير تطبيقات ويب داخلية باستخدام Node.js لدعم عمليات الأعمال.",
     developerDesc:
       "تطوير تطبيقات ويب مبتكرة تحل مشكلات واقعية وتحسن تجربة المستخدم وتقدم قيمة حقيقية للأعمال والمجتمع.",
 
     projectsTitle: "المشاريع",
 
-    project1Title: "اسم المشروع",
-    project1Desc: "أهم النقاط",
+    project1Title: "Camel Box",
+    project1Desc:
+      "لعبة متصفح من 24 مستوى لتعليم flexbox: وجّه الجمال إلى سجادها باستخدام أصناف Tailwind أو CSS. مستوحاة من Flexbox Froggy.",
 
-    project2Title: "اسم المشروع",
-    project2Desc: "أهم النقاط",
+    project2Title: "Grocery",
+    project2Desc:
+      "تطبيق ويب للجوال لإرسال قوائم البقالة إلى جهات اتصالك ومشاركتها مع أفراد منزلك، بالعربية والإنجليزية. مبني باستخدام Next.js وTypeScript وPostgreSQL. قيد التطوير.",
 
     project3Title: "اسم المشروع",
     project3Desc: "أهم النقاط"
