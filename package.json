@@ -1,0 +1,22 @@
+{
+  "name": "a-alzahrani-portfolio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "aos": "^3.0.0-beta.6",
+    "basecoat-css": "^1.5.2",
+    "daisyui": "^5.8.3",
+    "preline": "^5.1.0",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+@import 'basecoat-css';
+@plugin "daisyui";
+
+/* Preline: hs-* variants, its colours (bg-primary, bg-overlay...) and its classes */
+@import 'preline/variants.css';
+@import 'preline/theme.css';
+@source '../node_modules/preline/dist/*.js';
+
+/* dark: utilities follow the site's theme button, not the system setting */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* no-hover: utilities apply on touch screens */
+@custom-variant no-hover (@media (hover: none));
+
+/* Colours that change with the theme. Registering them as colours lets :root
+   fade them once for the whole page, instead of every element on its own. */
+@property --canvas {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #ffffff;
+}
+
+@property --ink {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #111827;
+}
+
+:root {
+  transition:
+    --canvas 0.15s ease,
+    --ink 0.15s ease;
+  --canvas: #ffffff;
+  --ink: #111827;
+}
+
+[data-theme='dark'] {
+  --canvas: #000000;
+  --ink: #ffffff;
+}
+
+/* Outside any @layer so these win over the page colours that daisyUI,
+   Preline and Basecoat set */
+:root,
+body {
+  background-color: var(--canvas);
+  color: var(--ink);
+}
+
+/* Exposed as utilities: bg-canvas, text-ink, border-ink, shadow-hard, tablet:* */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-ink: var(--ink);
+  --shadow-hard: -3px 4px 0 var(--ink);
+  --font-sans: 'Google Sans', 'Noto Sans Arabic', Arial, sans-serif;
+  --breakpoint-tablet: 64rem; /* 1024px */
+  --animate-wiggle: wiggle 0.5s ease-in-out 2;
+
+  @keyframes wiggle {
+    25% {
+      transform: rotate(-10deg);
+    }
+    75% {
+      transform: rotate(10deg);
+    }
+  }
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply font-extrabold leading-[normal];
+  }
+
+  p {
+    @apply font-normal;
+  }
+}
+
+/* The bordered box with a hard shadow, used by the nav, cards and button */
+@utility panel {
+  @apply rounded-[10px] border-2 border-ink bg-canvas shadow-hard;
+}
+
+/* Clickable things: pushed onto their shadow on click, clear outline on keyboard focus */
+@utility press {
+  @apply transition-transform duration-100 active:-translate-x-[3px] active:translate-y-1 active:shadow-none focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink;
+}
