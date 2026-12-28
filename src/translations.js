@@ -25,7 +25,7 @@ export const translations = {
     homeTitle: "Abdulrahman Alzahrani",
 
     homeDescription:
-      "Software developer with a Computer Science degree from Umm Al-Qura University. I build web applications with Node.js and Next.js, and I have automated email workflows for 30 employees and tracked 26 KPIs to support product decisions. I turn user feedback and business needs into technical solutions.",
+      "Software developer with a Computer Science degree. I build web applications, automate everyday work, and turn user feedback and business needs into simple, useful solutions.",
 
     experienceTitle: "Work Experience",
 
@@ -101,7 +101,7 @@ export const translations = {
     homeTitle: "عبدالرحمن الزهراني",
 
     homeDescription:
-      "مطور برمجيات حاصل على بكالوريوس علوم الحاسب من جامعة أم القرى. أطور تطبيقات الويب باستخدام Node.js وNext.js، وقمت بأتمتة مراسلات البريد الإلكتروني لـ 30 موظفاً ومتابعة 26 مؤشر أداء لدعم قرارات المنتج. أحوّل آراء المستخدمين واحتياجات العمل إلى حلول تقنية.",
+      "مطور برمجيات حاصل على بكالوريوس في علوم الحاسب. أطور تطبيقات الويب، وأؤتمت الأعمال اليومية، وأحوّل آراء المستخدمين واحتياجات العمل إلى حلول بسيطة ومفيدة.",
 
     experienceTitle: "الخبرات العملية",
 
