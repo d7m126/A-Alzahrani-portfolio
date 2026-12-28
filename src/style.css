@@ -56,6 +56,20 @@ body {
   --font-sans: 'Google Sans', 'Noto Sans Arabic', Arial, sans-serif;
   --breakpoint-tablet: 64rem; /* 1024px */
   --animate-wiggle: wiggle 0.5s ease-in-out 2;
+  --animate-dot: dot 1.2s ease-in-out infinite;
+
+  @keyframes dot {
+    0%,
+    60%,
+    100% {
+      opacity: 0.2;
+      transform: none;
+    }
+    30% {
+      opacity: 1;
+      transform: translateY(-4px);
+    }
+  }
 
   @keyframes wiggle {
     25% {
